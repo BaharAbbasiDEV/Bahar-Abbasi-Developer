@@ -1,4 +1,3 @@
-# Bahar-Abbasi-Developer
 # Hi, I'm Bahareh Abbasi 👋
 
 ### AI Developer & Automation Specialist
